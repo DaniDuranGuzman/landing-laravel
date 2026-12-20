@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Iniciar sesión · AiPinto</title>
+    <title>Iniciar sesión · Tienda en línea · infra22170172.online</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
@@ -78,7 +78,7 @@
     <main class="tarjeta">
         @include('partials.zona')
         <span class="insignia">Acceso restringido</span>
-        <h1>AiPinto · Tienda en línea</h1>
+        <h1>Tienda en línea · infra22170172.online</h1>
         <p class="sub">Inicia sesión para ver la página.</p>
 
         @if (session('error'))

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Verificación en dos pasos · AiPinto</title>
+    <title>Verificación en dos pasos · Tienda en línea · infra22170172.online</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: radial-gradient(circle at 20% 20%, #1e3a8a 0%, #0f1f4d 45%, #0a1230 100%); color: #e2e8f0; padding: 24px; }

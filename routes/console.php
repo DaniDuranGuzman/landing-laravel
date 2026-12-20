@@ -14,5 +14,5 @@ Artisan::command('mfa:secreto {cuenta=admin}', function (string $cuenta) {
     $this->line("LOGIN_TOTP_SECRET={$secreto}");
     $this->newLine();
     $this->info('Agrégalo en Google Authenticator con "Ingresar clave de configuración", o convierte esta URI en QR:');
-    $this->line(Totp::uri($secreto, $cuenta, 'AiPinto'));
+    $this->line(Totp::uri($secreto, $cuenta, 'infra22170172.online'));
 })->purpose('Genera el secreto del MFA (código de 6 dígitos)');
