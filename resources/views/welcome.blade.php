@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Infraestructura en la Nube</title>
+<title>Tienda en línea · infra22170172.online</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Segoe UI',system-ui,sans-serif;min-height:100vh;background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 50%,#0f172a 100%);color:#e2e8f0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 20px}
@@ -24,8 +24,9 @@ footer{margin-top:40px;font-size:.8rem;color:#64748b;text-align:center}
 </style>
 </head>
 <body>
+@include('partials.zona')
 <div class="badge">{{ env('APP_SERVER', 'Server') }}</div>
-<h1>Infraestructura en la Nube</h1>
+<h1>Tienda en línea · infra22170172.online</h1>
 <p class="sub">Laboratorio de servidores Rocky Linux 9 en DigitalOcean, protegido con Cloudflare, balanceo de carga y hardening de SSH con triple autenticación.</p>
 <div class="flow">
 <div class="node"><b>Cloudflare</b><span>Proxy</span></div><div class="arrow">→</div>
