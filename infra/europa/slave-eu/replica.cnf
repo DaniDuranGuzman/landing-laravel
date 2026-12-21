@@ -1,9 +1,0 @@
-# /etc/my.cnf.d/replica.cnf  (slave-EU)
-[mysqld]
-server-id        = 3
-read_only        = 1
-# super_read_only = 1   # activalo DESPUES de crear el usuario app_lectura
-relay_log        = relay-bin
-skip-log-bin
-# Escucha solo en la privada y en la VPN, nunca en la publica
-bind-address     = 0.0.0.0   # el firewall solo deja entrar a page1 y page2
