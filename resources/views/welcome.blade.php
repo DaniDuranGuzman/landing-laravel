@@ -31,14 +31,13 @@ footer{margin-top:40px;font-size:.8rem;color:#64748b;text-align:center}
 <div class="flow">
 <div class="node"><b>Cloudflare</b><span>Proxy</span></div><div class="arrow">→</div>
 <div class="node"><b>LB</b><span>Nginx</span></div><div class="arrow">→</div>
-<div class="node {{ env('APP_SERVER') == 'Server 1' ? 'active' : '' }}"><b>Web 1</b><span>Laravel</span></div>
-<div class="node {{ env('APP_SERVER') == 'Server 2' ? 'active' : '' }}"><b>Web 2</b><span>Laravel</span></div><div class="arrow">→</div>
+<div class="node active"><b>Web 1</b><span>Laravel</span></div><div class="arrow">→</div>
 <div class="node"><b>DB</b><span>MariaDB</span></div>
 </div>
 <div class="cards">
 <div class="card"><h3>🔐 Triple autenticación</h3><p>Llave privada, contraseña y código OTP para cada acceso.</p></div>
 <div class="card"><h3>🧱 Doble firewall</h3><p>Firewall de DigitalOcean y firewalld en cada servidor.</p></div>
-<div class="card"><h3>⚖️ Balanceo de carga</h3><p>Nginx reparte el tráfico entre Web 1 y Web 2.</p></div>
+<div class="card"><h3>⚖️ Balanceo de carga</h3><p>Nginx manda el tráfico a Web 1.</p></div>
 <div class="card"><h3>☁️ Proxy Cloudflare</h3><p>Oculta la IP real y protege contra ataques.</p></div>
 </div>
 <footer>Atendido por <b>{{ gethostname() }}</b> · {{ date('d/m/Y H:i') }}</footer>
